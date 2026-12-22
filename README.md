@@ -287,7 +287,7 @@
 
 <code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Data visualization</code>
 
-### 🤖 Sofrecom · QA Automation
+### 🤖 Sofrecom GESPI_TNR · QA Automation
 
 <b>A full QA automation system built with Robot Framework.</b> End-to-end suites, data-driven cases, reporting and CI execution, packaged so teams could run the regression reliably and act on the results.
 
