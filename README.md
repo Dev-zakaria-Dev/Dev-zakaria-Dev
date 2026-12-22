@@ -82,116 +82,140 @@
 
 ## ◈ Stack
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://www.php.net/"><img src="assets/icons/php.svg" width="48" height="48" alt="PHP" /></a>
-      <br /><b>PHP</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://laravel.com/"><img src="assets/icons/laravel.svg" width="48" height="48" alt="Laravel" /></a>
-      <br /><b>Laravel</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" /></a>
-      <br /><b>JavaScript</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.typescriptlang.org/"><img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" /></a>
-      <br /><b>TypeScript</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://react.dev/"><img src="assets/icons/react.svg" width="48" height="48" alt="React" /></a>
-      <br /><b>React</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://nodejs.org/"><img src="assets/icons/nodedotjs.svg" width="48" height="48" alt="Node.js" /></a>
-      <br /><b>Node.js</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="48" height="48" alt="Python" /></a>
-      <br /><b>Python</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" /></a>
-      <br /><b>PostgreSQL</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://www.mysql.com/"><img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" /></a>
-      <br /><b>MySQL</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://mariadb.org/"><img src="assets/icons/mariadb.svg" width="48" height="48" alt="MariaDB" /></a>
-      <br /><b>MariaDB</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://tailwindcss.com/"><img src="assets/icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" /></a>
-      <br /><b>Tailwind CSS</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" /></a>
-      <br /><b>Docker</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="48" height="48" alt="Git" /></a>
-      <br /><b>Git</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/features/actions"><img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /></a>
-      <br /><b>GitHub Actions</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://vite.dev/"><img src="assets/icons/vite.svg" width="48" height="48" alt="Vite" /></a>
-      <br /><b>Vite</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://ubuntu.com/"><img src="assets/icons/ubuntu.svg" width="48" height="48" alt="Ubuntu" /></a>
-      <br /><b>Ubuntu</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://podman.io/"><img src="assets/icons/podman.svg" width="48" height="48" alt="Podman" /></a>
-      <br /><b>Podman</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://robotframework.org/"><img src="assets/icons/robotframework.svg" width="48" height="48" alt="Robot Framework" /></a>
-      <br /><b>Robot Framework</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.postman.com/"><img src="assets/icons/postman.svg" width="48" height="48" alt="Postman" /></a>
-      <br /><b>Postman</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://grafana.com/"><img src="assets/icons/grafana.svg" width="48" height="48" alt="Grafana" /></a>
-      <br /><b>Grafana</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://kafka.apache.org/"><img src="assets/icons/kafka.svg" width="48" height="48" alt="Apache Kafka" /></a>
-      <br /><b>Kafka</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://rabbitmq.com/"><img src="assets/icons/rabbitmq.svg" width="48" height="48" alt="RabbitMQ" /></a>
-      <br /><b>RabbitMQ</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://rust-lang.org/"><img src="assets/icons/rust.svg" width="48" height="48" alt="Rust" /></a>
-      <br /><b>Rust</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://tauri.app/"><img src="assets/icons/tauri.svg" width="48" height="48" alt="Tauri" /></a>
-      <br /><b>Tauri</b>
-    </td>
-  </tr>
-</table>
+<table align="center" border="0" cellPadding="2" cellSpacing="2">
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.php.net/"><img src="assets/icons/php.svg" width="22" height="22" alt="PHP" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>PHP</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://laravel.com/"><img src="assets/icons/laravel.svg" width="22" height="22" alt="Laravel" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Laravel</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/javascript.svg" width="22" height="22" alt="JavaScript" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>JavaScript</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.typescriptlang.org/"><img src="assets/icons/typescript.svg" width="22" height="22" alt="TypeScript" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>TypeScript</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://react.dev/"><img src="assets/icons/react.svg" width="22" height="22" alt="React" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>React</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://nodejs.org/"><img src="assets/icons/nodedotjs.svg" width="22" height="22" alt="Node.js" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Node.js</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="22" height="22" alt="Python" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Python</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" width="22" height="22" alt="PostgreSQL" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>PostgreSQL</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.mysql.com/"><img src="assets/icons/mysql.svg" width="22" height="22" alt="MySQL" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>MySQL</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://mariadb.org/"><img src="assets/icons/mariadb.svg" width="22" height="22" alt="MariaDB" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>MariaDB</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://tailwindcss.com/"><img src="assets/icons/tailwindcss.svg" width="22" height="22" alt="Tailwind CSS" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Tailwind CSS</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="22" height="22" alt="Docker" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Docker</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="22" height="22" alt="Git" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Git</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://github.com/features/actions"><img src="assets/icons/githubactions.svg" width="22" height="22" alt="GitHub Actions" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>GitHub Actions</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://vite.dev/"><img src="assets/icons/vite.svg" width="22" height="22" alt="Vite" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Vite</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://ubuntu.com/"><img src="assets/icons/ubuntu.svg" width="22" height="22" alt="Ubuntu" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Ubuntu</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://podman.io/"><img src="assets/icons/podman.svg" width="22" height="22" alt="Podman" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Podman</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://robotframework.org/"><img src="assets/icons/robotframework.svg" width="22" height="22" alt="Robot Framework" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Robot Framework</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.postman.com/"><img src="assets/icons/postman.svg" width="22" height="22" alt="Postman" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Postman</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://grafana.com/"><img src="assets/icons/grafana.svg" width="22" height="22" alt="Grafana" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Grafana</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://kafka.apache.org/"><img src="assets/icons/kafka.svg" width="22" height="22" alt="Kafka" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Kafka</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://rabbitmq.com/"><img src="assets/icons/rabbitmq.svg" width="22" height="22" alt="RabbitMQ" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>RabbitMQ</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://rust-lang.org/"><img src="assets/icons/rust.svg" width="22" height="22" alt="Rust" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Rust</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://tauri.app/"><img src="assets/icons/tauri.svg" width="22" height="22" alt="Tauri" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Tauri</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://archlinux.org/"><img src="assets/icons/archlinux.svg" width="22" height="22" alt="Arch Linux" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Arch Linux</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://kubernetes.io/"><img src="assets/icons/kubernetes.svg" width="22" height="22" alt="Kubernetes" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Kubernetes</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://www.usebruno.com/"><img src="assets/icons/bruno.svg" width="22" height="22" alt="Bruno" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Bruno</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://crowdsec.net/"><img src="assets/icons/crowdsec.svg" width="22" height="22" alt="CrowdSec" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>CrowdSec</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://code.visualstudio.com/"><img src="assets/icons/vscode.svg" width="22" height="22" alt="VS Code" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>VS Code</b></span>
+        </td>
+        <td width="20%" align="center" style="border:1px solid #4b5a66; border-radius:10px; padding:5px 2px;">
+          <a href="https://java.com/"><img src="assets/icons/java.svg" width="22" height="22" alt="Java" style="vertical-align:middle; margin-right:3px;" /></a>
+          <span style="font-size:12px;"><b>Java</b></span>
+        </td>
+    </tr>
+    </table>
 
 <p align="center">
   <sub>Also comfortable in: C/C++ · Redis · NATS · Prometheus · Suricata · Framer Motion</sub>
