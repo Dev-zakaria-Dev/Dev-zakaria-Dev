@@ -1,111 +1,237 @@
-# 🌐 DEMONIC CALCULATION NODE: DEV-ZAKARIA-DEV
+<div align="center">
+
+<!-- Animated header. Palette sampled from fang_yuan.jpg. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f12,50:1a1f23,100:31393f&height=240&section=header&text=Zakaria%20Fekkak&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Software%20Developer%20%E2%80%A2%20Casablanca%2C%20Morocco&descSize=20&descAlignY=70&fontColor=E6EAED" width="100%" alt="Zakaria Fekkak, Full-Stack Software Developer, based in Casablanca Morocco" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dev-zakaria-Dev/Dev-zakaria-Dev/main/fang_yuan.jpg" alt="Fang Yuan - Perseverance" width="100%" style="max-height: 380px; object-fit: cover; border-radius: 8px; border: 2px solid #00FF66;" />
+  <a href="https://github.com/Dev-zakaria-Dev"><img src="https://img.shields.io/badge/GitHub-Dev-zakaria-Dev-1a1f23?style=for-the-badge&logo=github&logoColor=9db4c0" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/zakaria-fekkak-5b4817289/"><img src="https://img.shields.io/badge/LinkedIn-zakaria-fekkak-1a1f23?style=for-the-badge&logo=linkedin&logoColor=0a66c2" alt="LinkedIn profile" /></a>
+  <a href="mailto:zakariafekkak62@gmail.com"><img src="https://img.shields.io/badge/Email-open-1a1f23?style=for-the-badge&logo=gmail&logoColor=d14836" alt="Email Zakaria" /></a>
+  <img src="https://img.shields.io/badge/Available-for-opportunities-2ea44f?style=for-the-badge" alt="Available for opportunities" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=2000&pause=1000&color=00FF66&center=true&vCenter=true&width=600&height=70&lines=%E2%96%A3+BENEFITS+ABOVE+ALL+%E2%96%A2;%3E_+REVERSIBLE+FATE+PROTOCOL;%3E_+REFINING+THE+SOUL+STACK..." alt="Fang Yuan System Typing" />
-</p>
----
-## 📊 TELEMETRY DIAGNOSTICS (CORE PERFORMANCE)
+</div>
 
-<table width="100%">
+<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
-    <!-- LEFT PANEL: SYSTEM DIAGNOSTICS -->
-    <td width="50%" valign="top">
-      <h4>⚡ CORE APERTURE SPECIFICATIONS</h4>
-      <p><code>[STATUS: ACTIVE]</code></p>
-      <ul>
-        <li><b>Rank:</b> Full-Stack Web Developer</li>
-        <li><b>Aperture Engine:</b> Modular Monolith Architecture</li>
-        <li><b>Primary Realm:</b> Backend Infrastructure Optimization</li>
-        <li><b>System Willpower:</b> Unyielding (Perseverance)</li>
-      </ul>
-      <hr />
-      <h4>📈 ALCHEMICAL PROGRESS</h4>
-      <code>Database Indexing</code>
-      <img src="https://geps.dev/progress/100?dangerColor=00FF66&warningColor=00FF66&successColor=00FF66" alt="100%" />
-      <code>Backend Logic (Laravel/Node)</code>
-      <img src="https://geps.dev/progress/85?dangerColor=00FF66&warningColor=00FF66&successColor=00FF66" alt="85%" />
-      <code>Dynamic SPA (React/Vue)</code>
-      <img src="https://geps.dev/progress/70?dangerColor=00FF66&warningColor=00FF66&successColor=00FF66" alt="70%" />
+    <td width="340" align="center" valign="middle">
+      <img src="fang_yuan.jpg" alt="Zakaria Fekkak profile banner" width="320" style="border-radius:16px; border:1px solid #2a333a;" />
     </td>
-    <td width="50%" valign="top">
-      <h4>💾 LINGUISTIC DISTRIBUTION RATIOS</h4>
-      <p><code>[COMPILING ECOSYSTEM...]</code></p>
-      <table>
-        <tr><td><b>PHP / Laravel</b></td><td><code>████████████████████████▒▒▒▒</code> 85%</td></tr>
-        <tr><td><b>JavaScript / TS</b></td><td><code>██████████████████░░░░░░░░░░</code> 65%</td></tr>
-        <tr><td><b>SQL Databases</b></td><td><code>██████████████████████░░░░░░</code> 75%</td></tr>
-        <tr><td><b>NoSQL Engines</b></td><td><code>████████████░░░░░░░░░░░░░░░░</code> 40%</td></tr>
-      </table>
-      <br />
-      <blockquote>
-        <b>Operational Protocol:</b> Deep focus on eliminating N+1 database constraints, standardizing query speeds, and refining seamless frontend data integration layers.
-      </blockquote>
+    <td valign="middle" align="left">
+      <p style="font-size:1.05rem; line-height:1.7; margin:0;">
+        I build <b>server-side systems and the interfaces that use them</b>: Laravel/PHP and Node/TypeScript APIs, React and Inertia surfaces, and relational data that stays fast as it grows.
+      </p>
+      <p style="line-height:1.7; margin:12px 0 0;">
+        Most recently I have been working on a read-only MES → PostgreSQL → Laravel/Inertia pipeline for factory WIP visibility, with idempotent imports and an event outbox.
+      </p>
+      <p style="margin:14px 0 0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:0.78rem; letter-spacing:0.12em;">
+        BACKEND · FRONTEND · DATA · DELIVERY
+      </p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <!-- A perfectly stable alternative to track commitments without crashes -->
-  <img src="https://img.shields.io/badge/Aperture_Contributions-170%2B_In_Past_Year-00FF66?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
 
----
+## ◈ What I build
 
-## 🛠️ REFINED PATHWAYS (TECH STACK)
+<table align="center" border="0" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Backend systems</b>
+      <ul>
+        <li>Laravel and PHP APIs, services and scheduled work</li>
+        <li>Node.js/TypeScript services and explicit REST contracts</li>
+        <li>Auth, validation, error handling and observability hooks</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>Product interfaces</b>
+      <ul>
+        <li>React/TypeScript and Inertia pages</li>
+        <li>Tailwind UI that is fast, responsive and accessible</li>
+        <li>Data flows that stay legible as the screen grows</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Data that performs</b>
+      <ul>
+        <li>Relational modeling in PostgreSQL, MySQL and MariaDB</li>
+        <li>Indexes, query plans and N+1 elimination</li>
+        <li>Safe imports, idempotent syncs and clear schemas</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>Delivery and operations</b>
+      <ul>
+        <li>Docker and Linux environments that reproduce</li>
+        <li>CI checks, tests and boring, reliable releases</li>
+        <li>Docs and runbooks the next person can actually use</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <br />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Inertia.js-9553E6?style=for-the-badge&logo=inertia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <br />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="assets/divider.svg" width="100%" alt="" />
 </p>
----
 
-## 🧬 AUTOMATED REFINEMENT PIPELINES
+## ◈ Stack
 
-This vector flowchart renders dynamically directly inside GitHub's rendering engine:
+<table align="center" border="0">
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.php.net/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/php.svg" width="48" height="48" alt="PHP" /></a>
+      <br /><b>PHP</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://laravel.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/laravel.svg" width="48" height="48" alt="Laravel" /></a>
+      <br /><b>Laravel</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/javascript.svg" width="48" height="48" alt="JavaScript" /></a>
+      <br /><b>JavaScript</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.typescriptlang.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/typescript.svg" width="48" height="48" alt="TypeScript" /></a>
+      <br /><b>TypeScript</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://react.dev/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/react.svg" width="48" height="48" alt="React" /></a>
+      <br /><b>React</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://nodejs.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/nodedotjs.svg" width="48" height="48" alt="Node.js" /></a>
+      <br /><b>Node.js</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.python.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/python.svg" width="48" height="48" alt="Python" /></a>
+      <br /><b>Python</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.postgresql.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/postgresql.svg" width="48" height="48" alt="PostgreSQL" /></a>
+      <br /><b>PostgreSQL</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.mysql.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/mysql.svg" width="48" height="48" alt="MySQL" /></a>
+      <br /><b>MySQL</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://mariadb.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/mariadb.svg" width="48" height="48" alt="MariaDB" /></a>
+      <br /><b>MariaDB</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://tailwindcss.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" /></a>
+      <br /><b>Tailwind CSS</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.docker.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/docker.svg" width="48" height="48" alt="Docker" /></a>
+      <br /><b>Docker</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="48" height="48" alt="Git" /></a>
+      <br /><b>Git</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/features/actions"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/githubactions.svg" width="48" height="48" alt="GitHub Actions" /></a>
+      <br /><b>GitHub Actions</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://vite.dev/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/vite.svg" width="48" height="48" alt="Vite" /></a>
+      <br /><b>Vite</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://ubuntu.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/ubuntu.svg" width="48" height="48" alt="Ubuntu" /></a>
+      <br /><b>Ubuntu</b>
+    </td>
+  </tr>
+</table>
 
-```mermaid
-graph LR
-    A[Raw Source Code] -->|Perseverance Gu| B(Automated Refinement)
-    B --> C{Optimization Test}
-    C -->|Pass| D[Deploy Production Monolith]
-    C -->|Fail| E[Isolate Aperture Flaws / Debug]
-    style A fill:#0d1117,stroke:#00FF66,stroke-width:2px,color:#fff
-    style B fill:#0d1117,stroke:#00FF66,stroke-width:2px,color:#fff
-    style C fill:#0d1117,stroke:#0088FF,stroke-width:2px,color:#fff
-    style D fill:#0d1117,stroke:#00FF66,stroke-width:4px,color:#fff
-    style E fill:#0d1117,stroke:#FF3333,stroke-width:2px,color:#fff
-```
+<p align="center">
+  <sub>Also comfortable in: C/C++ · Redis · NATS · Grafana · Prometheus · Suricata · Framer Motion</sub>
+</p>
 
-Database Indexing Mastery  [████████████████████████████] 100%
-Backend Architecture Logic  [████████████████████████░░░░] 85%
-Frontend Vector Rendering  [████████████████████░░░░░░░░] 70%
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
 
-```json
-{
-  "comms": {
-    "linkedin": "[https://www.linkedin.com/in/zakaria-fekkak-5b4817289](https://www.linkedin.com/in/zakaria-fekkak-5b4817289)",
-    "secure_email": "utsuroutsuro07@gmail.com"
-  },
-  "protocols": [
-    "RESTful APIs",
-    "Calculated Monoliths",
-    "Absolute Efficiency"
-  ]
-}
-```
+## ◈ Selected work
 
+### 🏢 Custom ERP Logistics
+
+<b>Dolibarr customization for logistics and finance.</b> Enterprise ERP tailoring with real-time shipment tracking and automated financial reporting exposed through RESTful hooks.
+
+<code>PHP</code> <code>Vanilla JS</code> <code>MariaDB</code> <code>Dolibarr API</code> <code>RESTful hooks</code>
+
+### 🌾 AgriKamili
+
+<b>An agricultural management platform for crop cycles, inventory and production insights.</b> Tracks field operations and turns the data into views growers can act on.
+
+<code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Data visualization</code>
+
+### 🛠 Latecoere INSIGHT · current
+
+<b>A WIP tracking cockpit for factory visibility.</b> A read-only MES integration, normalized event storage, idempotent imports, and an operator-facing floor view built with Laravel and Inertia/React.
+
+<code>Laravel 13</code> <code>Inertia</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>MES (read-only)</code>
+
+Happy to walk through the architecture or the trade-offs behind any of these.
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
+## ◈ Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dev-zakaria-Dev" alt="GitHub profile details card" />
+</p>
+
+<p align="center">
+  <sub>Public activity, refreshed automatically from GitHub.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</p>
+
+## ◈ Contact
+
+<table align="center" border="0" width="100%">
+  <tr>
+    <th align="left">Channel</th>
+    <th align="left">Handle</th>
+  </tr>
+  <tr>
+    <td>Email</td>
+    <td><a href="mailto:zakariafekkak62@gmail.com">zakariafekkak62@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td>LinkedIn</td>
+    <td><a href="https://www.linkedin.com/in/zakaria-fekkak-5b4817289/">in/zakaria-fekkak-5b4817289</a></td>
+  </tr>
+  <tr>
+    <td>GitHub</td>
+    <td><a href="https://github.com/Dev-zakaria-Dev">@Dev-zakaria-Dev</a></td>
+  </tr>
+</table>
+
+Open to full-stack roles, contract work, and infrastructure problems worth solving. If you have something in mind, send a message — the channel is open.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f12,50:1a1f23,100:31393f&height=120&section=footer" width="100%" alt="" />
+</p>
+
+<div align="center">
+  <sub>Zakaria Fekkak · Full-Stack Software Developer · Casablanca, Morocco</sub>
+</div>
