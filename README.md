@@ -85,55 +85,55 @@
 <table align="center" border="0">
   <tr>
     <td align="center" width="25%">
-      <a href="https://www.php.net/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/php.svg" width="48" height="48" alt="PHP" /></a>
+      <a href="https://www.php.net/"><img src="assets/icons/php.svg" width="48" height="48" alt="PHP" /></a>
       <br /><b>PHP</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://laravel.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/laravel.svg" width="48" height="48" alt="Laravel" /></a>
+      <a href="https://laravel.com/"><img src="assets/icons/laravel.svg" width="48" height="48" alt="Laravel" /></a>
       <br /><b>Laravel</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/javascript.svg" width="48" height="48" alt="JavaScript" /></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" /></a>
       <br /><b>JavaScript</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.typescriptlang.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/typescript.svg" width="48" height="48" alt="TypeScript" /></a>
+      <a href="https://www.typescriptlang.org/"><img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" /></a>
       <br /><b>TypeScript</b>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="https://react.dev/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/react.svg" width="48" height="48" alt="React" /></a>
+      <a href="https://react.dev/"><img src="assets/icons/react.svg" width="48" height="48" alt="React" /></a>
       <br /><b>React</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://nodejs.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/nodedotjs.svg" width="48" height="48" alt="Node.js" /></a>
+      <a href="https://nodejs.org/"><img src="assets/icons/nodedotjs.svg" width="48" height="48" alt="Node.js" /></a>
       <br /><b>Node.js</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.python.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/python.svg" width="48" height="48" alt="Python" /></a>
+      <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="48" height="48" alt="Python" /></a>
       <br /><b>Python</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.postgresql.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/postgresql.svg" width="48" height="48" alt="PostgreSQL" /></a>
+      <a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" /></a>
       <br /><b>PostgreSQL</b>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="https://www.mysql.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/mysql.svg" width="48" height="48" alt="MySQL" /></a>
+      <a href="https://www.mysql.com/"><img src="assets/icons/mysql.svg" width="48" height="48" alt="MySQL" /></a>
       <br /><b>MySQL</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://mariadb.org/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/mariadb.svg" width="48" height="48" alt="MariaDB" /></a>
+      <a href="https://mariadb.org/"><img src="assets/icons/mariadb.svg" width="48" height="48" alt="MariaDB" /></a>
       <br /><b>MariaDB</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://tailwindcss.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" /></a>
+      <a href="https://tailwindcss.com/"><img src="assets/icons/tailwindcss.svg" width="48" height="48" alt="Tailwind CSS" /></a>
       <br /><b>Tailwind CSS</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.docker.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/docker.svg" width="48" height="48" alt="Docker" /></a>
+      <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" /></a>
       <br /><b>Docker</b>
     </td>
   </tr>
@@ -143,22 +143,40 @@
       <br /><b>Git</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/features/actions"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/githubactions.svg" width="48" height="48" alt="GitHub Actions" /></a>
+      <a href="https://github.com/features/actions"><img src="assets/icons/githubactions.svg" width="48" height="48" alt="GitHub Actions" /></a>
       <br /><b>GitHub Actions</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://vite.dev/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/vite.svg" width="48" height="48" alt="Vite" /></a>
+      <a href="https://vite.dev/"><img src="assets/icons/vite.svg" width="48" height="48" alt="Vite" /></a>
       <br /><b>Vite</b>
     </td>
     <td align="center" width="25%">
-      <a href="https://ubuntu.com/"><img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/ubuntu.svg" width="48" height="48" alt="Ubuntu" /></a>
+      <a href="https://ubuntu.com/"><img src="assets/icons/ubuntu.svg" width="48" height="48" alt="Ubuntu" /></a>
       <br /><b>Ubuntu</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://podman.io/"><img src="assets/icons/podman.svg" width="48" height="48" alt="Podman" /></a>
+      <br /><b>Podman</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://robotframework.org/"><img src="assets/icons/robotframework.svg" width="48" height="48" alt="Robot Framework" /></a>
+      <br /><b>Robot Framework</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.postman.com/"><img src="assets/icons/postman.svg" width="48" height="48" alt="Postman" /></a>
+      <br /><b>Postman</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://grafana.com/"><img src="assets/icons/grafana.svg" width="48" height="48" alt="Grafana" /></a>
+      <br /><b>Grafana</b>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>Also comfortable in: C/C++ · Redis · NATS · Grafana · Prometheus · Suricata · Framer Motion</sub>
+  <sub>Also comfortable in: C/C++ · Redis · NATS · Prometheus · Suricata · Framer Motion</sub>
 </p>
 
 <p align="center">
@@ -178,6 +196,12 @@
 <b>An agricultural management platform for crop cycles, inventory and production insights.</b> Tracks field operations and turns the data into views growers can act on.
 
 <code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Data visualization</code>
+
+### 🤖 Sofrecom · QA Automation
+
+<b>A full QA automation system built with Robot Framework.</b> End-to-end suites, data-driven cases, reporting and CI execution, packaged so teams could run the regression reliably and act on the results.
+
+<code>Robot Framework</code> <code>Python</code> <code>Docker</code> <code>Podman</code> <code>CI</code>
 
 ### 🛠 Latecoere INSIGHT · current
 
