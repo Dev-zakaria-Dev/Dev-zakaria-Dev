@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="36" viewBox="0 0 240 36" role="img" aria-label="Available for opportunities">
+  <rect width="240" height="36" rx="6" fill="#1a1f23"/>
+  <rect x="0.5" y="0.5" width="239" height="35" rx="5.5" fill="none" stroke="#2a333a"/>
+  <circle cx="19" cy="18" r="5" fill="#2ea44f"/>
+  <text x="32" y="23" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#9db4c0">Available</text>
+  <text x="104" y="23" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#e6eaed">for opportunities</text>
+</svg>
