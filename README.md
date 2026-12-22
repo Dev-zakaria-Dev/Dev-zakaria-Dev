@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated header. Palette sampled from fang_yuan.jpg. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f12,50:1a1f23,100:31393f&height=240&section=header&text=Zakaria%20Fekkak&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Software%20Developer%20%E2%80%A2%20Casablanca%2C%20Morocco&descSize=20&descAlignY=70&fontColor=E6EAED" width="100%" alt="Zakaria Fekkak, Full-Stack Software Developer, based in Casablanca Morocco" />
+<img src="assets/header.gif" width="100%" alt="Animated header: Zakaria Fekkak, Full-Stack Software Developer, Casablanca Morocco" />
 
 <p align="center">
   <a href="https://github.com/Dev-zakaria-Dev"><img src="https://img.shields.io/badge/GitHub-Dev-zakaria-Dev-1a1f23?style=for-the-badge&logo=github&logoColor=9db4c0" alt="GitHub profile" /></a>
@@ -19,7 +19,7 @@
     </td>
     <td valign="middle" align="left">
       <p style="font-size:1.05rem; line-height:1.7; margin:0;">
-        I build <b>server-side systems and the interfaces that use them</b>: Laravel/PHP and Node/TypeScript APIs, React and Inertia surfaces, and relational data that stays fast as it grows.
+        I build <b>server-side systems and the interfaces that use them</b>: Laravel/PHP and Node/TypeScript APIs, React and Inertia surfaces, Rust/Tauri desktop tools, and relational data that stays fast as it grows.
       </p>
       <p style="line-height:1.7; margin:12px 0 0;">
         Most recently I have been working on a read-only MES → PostgreSQL → Laravel/Inertia pipeline for factory WIP visibility, with idempotent imports and an event outbox.
@@ -173,6 +173,24 @@
       <br /><b>Grafana</b>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://kafka.apache.org/"><img src="assets/icons/kafka.svg" width="48" height="48" alt="Apache Kafka" /></a>
+      <br /><b>Kafka</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://rabbitmq.com/"><img src="assets/icons/rabbitmq.svg" width="48" height="48" alt="RabbitMQ" /></a>
+      <br /><b>RabbitMQ</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://rust-lang.org/"><img src="assets/icons/rust.svg" width="48" height="48" alt="Rust" /></a>
+      <br /><b>Rust</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://tauri.app/"><img src="assets/icons/tauri.svg" width="48" height="48" alt="Tauri" /></a>
+      <br /><b>Tauri</b>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
@@ -208,6 +226,12 @@
 <b>A WIP tracking cockpit for factory visibility.</b> A read-only MES integration, normalized event storage, idempotent imports, and an operator-facing floor view built with Laravel and Inertia/React.
 
 <code>Laravel 13</code> <code>Inertia</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>MES (read-only)</code>
+
+### 🦀 Latécoère Structure Agent · MVP
+
+<b>A local-first desktop workspace for structural-part demand and stock coverage.</b> Tauri + React + Rust reads the SAP/INDEX workbooks read-only, validates the inputs, and turns coverage, gaps and reallocation evidence into a review flow and an Excel report.
+
+<code>Rust</code> <code>Tauri</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code> <code>Excel</code>
 
 Happy to walk through the architecture or the trade-offs behind any of these.
 
