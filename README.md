@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Animated header: 100 fps, 1.5s seamless loop, vivid neon gradient + synthwave grid + colored cards. -->
+<!-- Animated header. Palette sampled from fang_yuan.jpg. -->
 <img src="assets/header.gif" width="100%" alt="Animated header: Zakaria Fekkak, Full-Stack Software Developer, Casablanca Morocco" />
 
 <p align="center">
