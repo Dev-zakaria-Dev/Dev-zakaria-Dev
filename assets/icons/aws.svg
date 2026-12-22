@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="AWS">
+  <style>.aws{transform-box:fill-box;transform-origin:center;animation:awsPulse 2.8s ease-in-out infinite}@keyframes awsPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}</style>
+  <g class="aws">
+    <rect x="1.5" y="3.5" width="21" height="17" rx="4" fill="#ff9900"/>
+    <text x="12" y="16" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#1a1f23">AWS</text>
+  </g>
+</svg>

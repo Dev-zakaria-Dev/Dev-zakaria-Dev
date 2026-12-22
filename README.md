@@ -218,6 +218,42 @@
           <a href="https://java.com/"><img src="assets/icons/java.svg" width="48" height="48" alt="Java" style="vertical-align:middle; margin-right:6px;" /></a>
           <span style="font-size:13px;"><b>Java</b></span>
         </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://aws.amazon.com/"><img src="assets/icons/aws.svg" width="48" height="48" alt="AWS" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>AWS</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://azure.microsoft.com/"><img src="assets/icons/azure.svg" width="48" height="48" alt="Azure" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>Azure</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/icons/css3.svg" width="48" height="48" alt="CSS" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>CSS</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://sqlite.org/"><img src="assets/icons/sqlite.svg" width="48" height="48" alt="SQLite" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>SQLite</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://redis.io/"><img src="assets/icons/redis.svg" width="48" height="48" alt="Redis" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>Redis</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://en.wikipedia.org/wiki/NoSQL"><img src="assets/icons/nosql.svg" width="48" height="48" alt="NoSQL" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>NoSQL</b></span>
+        </td>
+    </tr>
+    <tr>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://inertiajs.com/"><img src="assets/icons/inertia.svg" width="48" height="48" alt="Inertia.js" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>Inertia.js</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://circleci.com/"><img src="assets/icons/cicd.svg" width="48" height="48" alt="CI/CD" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>CI/CD</b></span>
+        </td>
     </tr>
     </table>
 

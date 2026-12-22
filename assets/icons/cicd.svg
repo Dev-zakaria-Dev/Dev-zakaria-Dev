@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="CI/CD">
+  <style>.cicd{transform-box:fill-box;transform-origin:center;animation:cicdSpin 6s linear infinite}@keyframes cicdSpin{0%{transform:rotate(0)}100%{transform:rotate(360)}}</style>
+  <g class="cicd">
+    <path d="M12 3a9 9 0 1 1-8.485 12" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round"/>
+    <polyline points="3,3 3,9 9,9" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="12" r="2" fill="#2ea44f"/>
+    <circle cx="19" cy="7" r="1.5" fill="#d29922"/>
+    <circle cx="7" cy="17" r="1.5" fill="#d1495b"/>
+  </g>
+</svg>
