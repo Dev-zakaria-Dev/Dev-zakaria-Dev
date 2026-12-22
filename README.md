@@ -254,6 +254,14 @@
           <a href="https://circleci.com/"><img src="assets/icons/cicd.svg" width="48" height="48" alt="CI/CD" style="vertical-align:middle; margin-right:6px;" /></a>
           <span style="font-size:13px;"><b>CI/CD</b></span>
         </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://signoz.io/"><img src="assets/icons/signoz.svg" width="48" height="48" alt="SigNoz" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>SigNoz</b></span>
+        </td>
+        <td width="25%" align="center" style="border:1px solid #4b5a66; border-radius:12px; padding:6px 2px;">
+          <a href="https://www.sonarqube.org/"><img src="assets/icons/sonarqube.svg" width="48" height="48" alt="SonarQube" style="vertical-align:middle; margin-right:6px;" /></a>
+          <span style="font-size:13px;"><b>SonarQube</b></span>
+        </td>
     </tr>
     </table>
 
