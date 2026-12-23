@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://github.com/Dev-zakaria-Dev"><img src="assets/badges/github.svg" alt="GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/zakaria-fekkak-5b4817289/"><img src="assets/badges/linkedin.svg" alt="LinkedIn profile" /></a>
   <a href="mailto:zakariafekkak62@gmail.com"><img src="assets/badges/email.svg" alt="Email Zakaria" /></a>
   <img src="assets/badges/available.svg" alt="Available for opportunities" />
 </p>
